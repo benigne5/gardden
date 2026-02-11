@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Gardens – home to Oddbox, Flourish & Cottage</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="logo">
+        <i class="fas fa-seedling" aria-hidden="true"></i> Gardens
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span class="hamburger"><i class="fas fa-leaf"></i> Menu</span>
+      </label>
+      <nav class="nav-menu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="boxes.html">Boxes</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero with hand-drawn style -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-badge">since 2025</span>
+          <h1>Grow with character, <br>not perfection.</h1>
+          <p>Odd veg, wildflowers, and monthly wisdom – delivered from our hands to yours. Europe, Asia, New Zealand.</p>
+          <div class="hero-buttons">
+            <a href="boxes.html" class="btn btn-primary">Find your box</a>
+            <a href="activities.html" class="btn btn-outline">Explore activities</a>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <i class="fas fa-carrot" aria-hidden="true"></i>
+          <i class="fas fa-leaf" aria-hidden="true"></i>
+          <i class="fas fa-flower" aria-hidden="true"></i>
+          <i class="fas fa-trowel" aria-hidden="true"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boxes preview -->
+    <section class="featured-boxes section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="subhead">our subscriptions</span>
+          <h2>Boxes that give back</h2>
+        </div>
+        <div class="card-grid">
+          <article class="box-card">
+            <div class="card-icon"><i class="fas fa-carrot"></i></div>
+            <h3>Oddbox</h3>
+            <span class="badge">weekly</span>
+            <ul>
+              <li>Wonky vegetables rejected by supermarkets</li>
+              <li>Blog with grower stories</li>
+              <li>Weekly deliveries</li>
+              <li>Vegetable seeds</li>
+            </ul>
+            <a href="boxes.html#odd" class="card-link">Say hello to odd <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="box-card">
+            <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+            <h3>Flourish</h3>
+            <span class="badge">four a year</span>
+            <ul>
+              <li>4 boxes a year (solstices)</li>
+              <li>Seeds + seed trays</li>
+              <li>Watering can</li>
+              <li>Handmade cruelty‑free soap</li>
+            </ul>
+            <a href="boxes.html#flourish" class="card-link">Nurture yourself <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="box-card">
+            <div class="card-icon"><i class="fas fa-house-flower"></i></div>
+            <h3>Cottage</h3>
+            <span class="badge">monthly</span>
+            <ul>
+              <li>Monthly box</li>
+              <li>Wild flower seeds</li>
+              <li>Fact cards & seed markers</li>
+              <li>Twine</li>
+            </ul>
+            <a href="boxes.html#cottage" class="card-link">Wild at heart <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+        <div class="custom-note">
+          <i class="fas fa-gift"></i>
+          <p><strong>Custom boxes for corporate & gifts?</strong> We’d love to co‑create. <a href="contact.html">Contact us to arrange →</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo"><i class="fas fa-seedling"></i> Gardens</a>
+        <p>Cultivating connections across Europe, Asia & New Zealand.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Bluesky"><i class="fab fa-bluesky"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="boxes.html">Boxes</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Boxes</h4>
+        <ul>
+          <li><a href="boxes.html#odd">Oddbox</a></li>
+          <li><a href="boxes.html#flourish">Flourish</a></li>
+          <li><a href="boxes.html#cottage">Cottage</a></li>
+          <li><a href="contact.html">Custom</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Garden notes</h4>
+        <form class="newsletter-form">
+          <label for="newsletter-email" class="visually-hidden">Your email</label>
+          <input type="email" id="newsletter-email" placeholder="your@email.com" required>
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Gardens – growing outside the box. Accessibility ready.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

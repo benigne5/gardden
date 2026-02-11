@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gardens – activities & advice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="logo"><i class="fas fa-seedling"></i> Gardens</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span class="hamburger"><i class="fas fa-leaf"></i> Menu</span>
+      </label>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="boxes.html">Boxes</a></li>
+          <li><a href="activities.html" class="active" aria-current="page">Activities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <h1>Always something growing</h1>
+        <p>Open gardens, diaries, talks, surveys – all free for our community.</p>
+      </div>
+    </section>
+
+    <!-- full list of activities (two columns) -->
+    <section class="activities-list section-padding">
+      <div class="container">
+        <div class="activities-grid">
+          <div>
+            <h2><i class="fas fa-calendar"></i> Core activities</h2>
+            <ul>
+              <li><i class="fas fa-fence"></i> Open gardens (Europe & NZ)</li>
+              <li><i class="fas fa-checklist"></i> Monthly gardening checklist</li>
+              <li><i class="fas fa-temperature-low"></i> Greenhouse tips</li>
+              <li><i class="fas fa-tools"></i> Garden maintenance advice</li>
+              <li><i class="fas fa-trowel"></i> Allotment jobs</li>
+            </ul>
+          </div>
+          <div>
+            <h2><i class="fas fa-plus-circle"></i> What else we offer</h2>
+            <ul>
+              <li><i class="fas fa-book-open"></i> Plant diary & progress notes</li>
+              <li><i class="fas fa-camera-retro"></i> Photographic competitions</li>
+              <li><i class="fas fa-chart-line"></i> Seasonal surveys</li>
+              <li><i class="fas fa-headset"></i> Online advice talks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ZONE – Plant Diary (checklist) + Photo Carousel -->
+    <section class="interactive-activities section-padding">
+      <div class="container">
+        <h2 class="section-title">🌿 This month's garden diary</h2>
+        <div class="interactive-grid">
+          <!-- Plant diary / checklist -->
+          <div class="widget-card">
+            <h3><i class="fas fa-check-double"></i> February allotment jobs</h3>
+            <div id="plant-diary-checklist" class="checklist"></div>
+            <div class="progress-area">
+              <span>Your progress:</span>
+              <span id="diary-percent">0%</span>
+              <progress id="diary-progress" value="0" max="100"></progress>
+            </div>
+          </div>
+          <!-- Photo competition carousel -->
+          <div class="widget-card">
+            <h3><i class="fas fa-camera"></i> Recent photo contest</h3>
+            <div class="carousel">
+              <img id="carousel-img" src="https://picsum.photos/id/104/400/250" alt="Garden photo competition entry">
+              <div class="carousel-controls">
+                <button id="carousel-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                <span id="carousel-counter">1/5</span>
+                <button id="carousel-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal survey quick -->
+          <div class="widget-card">
+            <h3><i class="fas fa-poll"></i> Seasonal survey</h3>
+            <p>What's your favourite season to garden?</p>
+            <form id="survey-form">
+              <label><input type="radio" name="season" value="Spring"> Spring</label>
+              <label><input type="radio" name="season" value="Summer"> Summer</label>
+              <label><input type="radio" name="season" value="Autumn"> Autumn</label>
+              <label><input type="radio" name="season" value="Winter"> Winter</label>
+              <button type="submit" class="btn-small">Vote</button>
+            </form>
+            <div id="survey-message" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- footer same as index, with unique IDs to avoid conflict -->
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="footer-logo"><i class="fas fa-seedling"></i> Gardens</a>
+        <p>Cultivating connections across Europe, Asia & New Zealand.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Bluesky"><i class="fab fa-bluesky"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="boxes.html">Boxes</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Boxes</h4>
+        <ul>
+          <li><a href="boxes.html#odd">Oddbox</a></li>
+          <li><a href="boxes.html#flourish">Flourish</a></li>
+          <li><a href="boxes.html#cottage">Cottage</a></li>
+          <li><a href="contact.html">Custom</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Garden notes</h4>
+        <form class="newsletter-form">
+          <label for="newsletter-email4" class="visually-hidden">Your email</label>
+          <input type="email" id="newsletter-email4" placeholder="your@email.com" required>
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Gardens – growing outside the box. Accessibility ready.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
